@@ -1,4 +1,4 @@
-Hi there, I'm Daniel Abebe 👋🇪🇹
+Hi there, I'm Daniel.A 👋
 
 I am an independent software builder and open-source creator focused on democratizing access to local-first AI agents and lightweight developer tools that run offline on everyday consumer laptops.
 
